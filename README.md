@@ -11,4 +11,4 @@ This repository documents my assignments, RTL implementations, verification exer
 ## Assignments & Milestones
 | Assignment | Module / Topic | Due Date | Status |
 | :--- | :--- | :---: | :---: |
-| [Assignment 1](./assignment_1/) | HDLBits: Combinational Logic Circuits | 6 Dec 2026 | In Progress |
+| [Assignment 1](./assignment_1/) | HDLBits: Combinational Logic Circuits | 6 Dec 2026 | Completed |
