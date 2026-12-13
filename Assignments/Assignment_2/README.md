@@ -1,11 +1,7 @@
 # Assignment 2: Pulse Generator Circuit
 
-Solutions for the **Circuits -> Combinational Logic** section on HDLBits.
+Verified the circuit with three test cases.
 
-## Progress Tracker
-| Sub-section | Total Problems | Status |
-| :--- | :---: | :---: |
-| `01_basic_gates` | 17 | Completed |
-| `02_multiplexers` | 5 | Completed |
-| `03_arithmetic_circuits` | 7 | Completed |
-| `04_karnaugh_map_to_circuit` | 8 | Completed |
+1) PULSE_PERIOD = 6, PULSE_DURATION = 3.
+2) PULSE_PERIOD = 5, PULSE_DURATION = 4.
+3) PULSE_PERIOD = 5, PULSE_DURATION = 2.
