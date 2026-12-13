@@ -1,5 +1,6 @@
 # Assignment 2: Pulse Generator Circuit
 
+Designed the parameterized pulse generator circuit with adjustable pulse duration and pulse period.
 Verified the circuit with three test cases.
 
 
