@@ -14,5 +14,5 @@ This repository documents my assignments, RTL implementations, verification exer
 | [Assignment 1](./assignment_1/) | HDLBits: Combinational Logic Circuits | 6 Dec 2026 | Completed |
 | [Assignment 2](./assignment_2/) | Pulse Generator Circuit | 13 Dec 2026 | Completed |
 | [Assignment 3](./assignment_3/) | Memory controller for Dualport RAM | 16 Dec 2026 | Completed |
-| [Assignment 4](./assignment_3/) | Memory controller for Dualport RAM | 17 Dec 2026 | Pending |
-| [Assignment 5](./assignment_3/) | Memory controller for Dualport RAM | 16 Dec 2026 | Pending |
+| [Assignment 4](./assignment_3/) | Detect Your Birthday | 17 Dec 2026 | Pending |
+| [Assignment 5](./assignment_3/) | Happy Birthday Problem | 20 Dec 2026 | Pending |
