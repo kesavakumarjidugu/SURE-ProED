@@ -1,4 +1,4 @@
-# Birthday Detector Circuit (`010110000`)
+# Birthday Detector Circuit
 
 Designed Mealy FSM sequence detector for the pattern `0101_10000` (corresponding to **May 16**)
 
